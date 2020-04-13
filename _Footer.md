@@ -1,1 +1,1 @@
-GowebUSA
+Copyright (c) [GowebUSA](http://www.gowebdesign.us)
