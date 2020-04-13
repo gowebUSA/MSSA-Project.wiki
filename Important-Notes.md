@@ -1,0 +1,16 @@
+1. [dotnet ef migrations add Initial] using cmd under the project folder on ASP.NET Core MVC 2 (ANCM2) page 214.
+<br />Other method is on [ASP.NET Core 3.1 Tutorial](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/adding-model?view=aspnetcore-3.1&tabs=visual-studio#scaffold-movie-pages) by using Power Shell.
+1. The default URL routing logic used by MVC uses a format like [this](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/adding-controller?view=aspnetcore-3.1&tabs=visual-studio#add-a-controller) to determine what code to invoke:
+<br />`/[Controller]/[ActionName]/[Parameters`
+<br />The routing format is set in the Configure method in Startup.cs file but modified on ANCM2 page 230.
+1. Use Microsoft.EntityFramework.SqlServer version 3.1.1
+1. Remove all comments inside @foreach statement under Views/Shared/Components/NavigationMenu/Default.cshtml or else, the menu selection will not work. ANCM2 page 214
+1. Remove the connection strings on your appsettings.json file by adding this code when [committing to GitHub](https://help.github.com/en/github/importing-your-projects-to-github/adding-an-existing-project-to-github-using-the-command-line).<br />
+`# ignore appsettings configuration files`<br />
+`**/appsettings.json`<br />
+`**/appsettings.development.json`<br />
+`**/appsettings.staging.json`<br />
+`**/appsettings.production.json`
+1. When [publishing](https://github.com/uid100/Publish-AppService-to-Azure#publish-appservice-to-azure) to Azure for the first time, make sure to chose self-contained in the publishing settings.
+1. If using Virtual Machine SQL Database using SSMS, use the following code:<br />
+`"Data Source=20.191.119.182,1433\\MSSQLSERVER;Database=o_maf;User ID=omafsqladmin;Password=sd7pa$$word;Connect Timeout=20;Encrypt=False;TrustServerCertificate=False;ApplicationIntent=ReadWrite;MultiSubnetFailover=False",`
