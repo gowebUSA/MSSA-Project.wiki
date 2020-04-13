@@ -8,3 +8,5 @@
 4. 200408, Checked and created the submission requirements for [Project Step 12 here](https://github.com/gowebUSA/MSSA-Project/tree/master/ProjectSteps/ProjectStep12). Since Azure SQL Database started working again, I created a new database in Azure `Database Name: sd7omaf`.
 5. 200412, Connected Azure SQL Database Server. 
 `sd7omaf.database.windows.net`
+6. 200413, Started Sprint Planning. Rearranged GitHub and utilizing all the tools in it like the issues and the project tabs.
+ 
