@@ -12,6 +12,7 @@
 `**/appsettings.staging.json`<br />
 `**/appsettings.production.json`
 1. When creating appsettings.json, you will need to follow instructions from the following:
+   * Use the SendEmailNotifications app as an example.
    * [Adding AppSettings.json Configuration](https://ballardsoftware.com/adding-appsettings-json-configuration-to-a-net-core-console-application/) to a .NET Core Console Application
    * Replace the [GUID](https://www.guidgenerator.com/online-guid-generator.aspx).
    * See the Microsoft Docs about [UserSecrets](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.configuration.usersecretsconfigurationextensions.addusersecrets?view=dotnet-plat-ext-3.1).
