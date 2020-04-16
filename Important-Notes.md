@@ -35,7 +35,7 @@
    * Views/Movies/Create.cshtml for initiation only.
    * Views/Movies/Edit&Details.cshtml for all of the properties.
    * Update the SeedData if applicable.
-   * Open PM, 
+   * Open Package Manager Console (PowerShell), 
       * Add-Migration MxCtrl
       * Drop-Database
       * Update-Database
