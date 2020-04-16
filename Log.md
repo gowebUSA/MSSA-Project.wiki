@@ -10,4 +10,5 @@
 `sd7omaf.database.windows.net`
    * Go to Overview/Set Firewall Settings and change the "Allow Azure services and resources to access this server" to YES.
 6. 200413, Started Sprint Planning. Rearranged GitHub and utilizing all the tools in it like the issues and the project tabs.
-7. 200415, Added a [search bar](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/search?view=aspnetcore-3.1) for Buno and SysReason. Republished to Azure.
+7. 200415, Added a [search bar](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/search?view=aspnetcore-3.1) for Buno, SysReason, and JobStat . Republished to Azure.
+8. 200415, Added more [fields](https://github.com/gowebUSA/MSSA-Project/issues/13) to make a full maintenance management system.
