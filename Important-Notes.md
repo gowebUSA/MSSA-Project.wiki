@@ -26,16 +26,16 @@
 1. Adding a field.
    * Models/Aircraft.cs
 	<br />**Build the app** - very important at this point.
-   * AircraftController.cs [Bind]
+   * AircraftController.cs `[Bind]`
       * Create
       * Edit
-      * ("Id, Buno, SysReason, JobStat, InitiateDate, UDP, Initiator, Discrepancy, 
-	<br />IwDate, Worker, CorrAction, Inspector, ComplDate, MxCtrl, MxCtrlNotes")
+      * `("Id, Buno, SysReason, JobStat, InitiateDate, UDP, Initiator, Discrepancy, 
+	<br />IwDate, Worker, CorrAction, Inspector, ComplDate, MxCtrl, MxCtrlNotes")`
    * Views/Aircraft/Index.cshtml
    * Views/Movies/Create.cshtml for initiation only.
    * Views/Movies/Edit&Details.cshtml for all of the properties.
    * Update the SeedData if applicable.
    * Open Package Manager Console (PowerShell), 
-      * Add-Migration MxCtrl
-      * Drop-Database
-      * Update-Database
+      * `Add-Migration MxCtrlNotes`
+      * `Drop-Database`
+      * `Update-Database`
