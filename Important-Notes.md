@@ -25,7 +25,7 @@
    * When using a dropdown list, use `<select asp-for="AircraftBuno" asp-items="Model.Buno" onchange="this.form.submit()">` to run the javascript. The important part is `onchange="this.form.submit()`.
 1. Adding a field.
    * Models/Aircraft.cs
-	<br />**Build the app**
+	<br />**Build the app** - very important at this point.
    * AircraftController.cs [Bind]
       * Create
       * Edit
