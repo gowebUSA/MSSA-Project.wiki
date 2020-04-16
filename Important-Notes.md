@@ -21,3 +21,21 @@
 1. When [publishing](https://github.com/uid100/Publish-AppService-to-Azure#publish-appservice-to-azure) to Azure for the first time, make sure to chose self-contained in the publishing settings.
 1. If using Virtual Machine SQL Database using SSMS, use the following code:<br />
 `"Data Source=20.191.119.182,1433\\MSSQLSERVER;Database=o_maf;User ID=omafsqladmin;Password=sd7pa$$word;Connect Timeout=20;Encrypt=False;TrustServerCertificate=False;ApplicationIntent=ReadWrite;MultiSubnetFailover=False",`
+1. Adding a [search bar](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/search?view=aspnetcore-3.1#add-search-by-genre).
+   * When using a dropdown list, use `<select asp-for="AircraftBuno" asp-items="Model.Buno" onchange="this.form.submit()">` to run the javascript. The important part is `onchange="this.form.submit()`.
+1. Adding a field.
+   * Models/Aircraft.cs
+	<br />**Build the app**
+   * AircraftController.cs [Bind]
+      * Create
+      * Edit
+      * ("Id, Buno, SysReason, JobStat, InitiateDate, UDP, Initiator, Discrepancy, 
+	<br />IwDate, Worker, CorrAction, Inspector, ComplDate, MxCtrl, MxCtrlNotes")
+   * Views/Aircraft/Index.cshtml
+   * Views/Movies/Create.cshtml for initiation only.
+   * Views/Movies/Edit&Details.cshtml for all of the properties.
+   * Update the SeedData if applicable.
+   * Open PM, 
+      * Add-Migration MxCtrl
+      * Drop-Database
+      * Update-Database
