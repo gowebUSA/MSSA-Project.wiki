@@ -18,6 +18,8 @@
    * See the Microsoft Docs about [UserSecrets](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.configuration.usersecretsconfigurationextensions.addusersecrets?view=dotnet-plat-ext-3.1).
    * This will reside in your local server. `dotnet user-secrets set MySecret "MySecretValue"`
    <br />Under `C:\Users\goric\AppData\Roaming\Microsoft\UserSecrets` folder.
+   * See Dan's [notes](https://github.com/uid100/Settings).
+   * See gitignore [pattern format](https://git-scm.com/docs/gitignore#_pattern_format).
 1. When [publishing](https://github.com/uid100/Publish-AppService-to-Azure#publish-appservice-to-azure) to Azure for the first time, make sure to chose self-contained in the publishing settings.
 1. If using Virtual Machine SQL Database using SSMS, use the following code:<br />
 `"Data Source=20.191.119.182,1433\\MSSQLSERVER;Database=o_maf;User ID=omafsqladmin;Password=sd7pa$$word;Connect Timeout=20;Encrypt=False;TrustServerCertificate=False;ApplicationIntent=ReadWrite;MultiSubnetFailover=False",`
