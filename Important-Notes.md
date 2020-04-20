@@ -41,3 +41,15 @@
       * `Add-Migration MxCtrlNotes`
       * `Drop-Database`
       * `Update-Database`
+1. When designing SQL Database, use the following:
+   * 1NF 
+      * Data into rows
+      * Attributes are same datatype across all rows
+      * All rows have a primary key (PK)
+      * No repeating group
+   * 2NF
+      * First be in 1NF.
+      * All non-key attribute must depend on the entire PK
+   * 3NF
+      * Frist be in 2NF
+      * Remove transitive dependencies
