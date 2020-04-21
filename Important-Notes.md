@@ -53,3 +53,7 @@
    * 3NF
       * Frist be in 2NF
       * Remove transitive dependencies
+1. You can only have one label with color #5319e7
+   * Bug
+   * Enhancement
+   * Template
