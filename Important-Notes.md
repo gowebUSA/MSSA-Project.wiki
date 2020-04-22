@@ -59,7 +59,7 @@
    * Project
    * Template
 1. Priority Levels and values:
-   * Priority #1 - Lowest
-   * Priority #2 - Intermediate
-   * Priority #3 - Medium
-   * Priority #4 - Highest, must be done first.
+   * Priority `#1` - Lowest
+   * Priority `#2` - Intermediate
+   * Priority `#3` - Medium
+   * Priority `#4` - Highest, must be done first.
