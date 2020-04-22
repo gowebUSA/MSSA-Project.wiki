@@ -22,7 +22,7 @@
    * See gitignore [pattern format](https://git-scm.com/docs/gitignore#_pattern_format).
 1. When [publishing](https://github.com/uid100/Publish-AppService-to-Azure#publish-appservice-to-azure) to Azure for the first time, make sure to chose self-contained in the publishing settings.
 1. If using Virtual Machine SQL Database using SSMS, use the following code:<br />
-`"Data Source=20.191.119.182,1433\\MSSQLSERVER;Database=o_maf;User ID=omafsqladmin;Password=sd7pa$$word;Connect Timeout=20;Encrypt=False;TrustServerCertificate=False;ApplicationIntent=ReadWrite;MultiSubnetFailover=False",`
+`"Data Source=20.191.119.182,1433\\MSSQLSERVER;Database=o_maf;User ID=omafsqladmin;Password={put_password_here};Connect Timeout=20;Encrypt=False;TrustServerCertificate=False;ApplicationIntent=ReadWrite;MultiSubnetFailover=False",`
 1. Adding a [search bar](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/search?view=aspnetcore-3.1#add-search-by-genre).
    * When using a dropdown list, use `<select asp-for="AircraftBuno" asp-items="Model.Buno" onchange="this.form.submit()">` to run the javascript. The important part is `onchange="this.form.submit()`.
 1. Adding a field.
