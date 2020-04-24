@@ -32,7 +32,7 @@
       * Create
       * Edit
       * `("Id, MCN, Buno, SysReason, JobStat, InitiateDate, UDP, Initiator, Discrepancy, 
-	<br />IwDate, Worker, CorrAction, Inspector, ComplDate, MxCtrl, MxCtrlNotes")`
+	IwDate, Worker, CorrAction, Inspector, ComplDate, MxCtrl, MxCtrlNotes")`
    * Views/Aircraft/Index.cshtml
    * Views/Movies/Create.cshtml for initiation only.
    * Views/Movies/Edit&Details.cshtml for all of the properties.
