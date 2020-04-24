@@ -31,7 +31,7 @@
    * AircraftController.cs `[Bind]`
       * Create
       * Edit
-      * `("Id, Buno, SysReason, JobStat, InitiateDate, UDP, Initiator, Discrepancy, 
+      * `("Id, MCN, Buno, SysReason, JobStat, InitiateDate, UDP, Initiator, Discrepancy, 
 	<br />IwDate, Worker, CorrAction, Inspector, ComplDate, MxCtrl, MxCtrlNotes")`
    * Views/Aircraft/Index.cshtml
    * Views/Movies/Create.cshtml for initiation only.
