@@ -62,6 +62,6 @@
       * If the value is 4, then you will use -4 for that sprint day when not completing an issue..
       * Once you complete that issue, you will double the amount to come down on the chart and reverse the effect of the negative value.
       * The higher the Remaining Effort above the Ideal Trend, the more issue pending.
-[![Burndown Chart](https://github.com/gowebUSA/MSSA-Project/blob/master/files/burndown-chart-coria.png?raw=true)](https://github.com/gowebUSA/MSSA-Project/blob/master/files/burndown-chart-coria.png?raw=true)
+[![Burndown Chart](https://github.com/gowebUSA/MSSA-Project/blob/master/files/burndown-chart-coria2.png?raw=true)](https://github.com/gowebUSA/MSSA-Project/blob/master/files/burndown-chart-coria2.png?raw=true)
 
 
