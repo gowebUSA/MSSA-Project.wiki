@@ -53,3 +53,14 @@
    * 3NF
       * Frist be in 2NF
       * Remove transitive dependencies
+1. Burndown Chart Instructions
+   * Downloaded from Coria
+   * Each update should rename the file using GWD standard naming convention.
+      * Sprint_Burndown_Chart_OMAF_200424 by adding the date at the end of the file.
+   * If you don't close a project, then you will input a ( - ) negative number based on their values.
+      * Use the [Legend page No. 2](https://github.com/gowebUSA/MSSA-Project/wiki/Legend) for priority levels.
+      * If the value is 4, then you will use -4 for that sprint day when not completing an issue..
+      * Once you complete that issue, you will double the amount to come down on the chart and reverse the effect of the negative value.
+      * The higher the Remaining Effort above the Ideal Trend, the more issue pending.
+
+
