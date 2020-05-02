@@ -64,5 +64,10 @@
       * Once you complete that issue, you will double the amount to come down on the chart and reverse the effect of the negative value.
       * The higher the Remaining Effort above the Ideal Trend, the more issue pending.
 [![Burndown Chart](https://github.com/gowebUSA/MSSA-Project/blob/master/files/burndown-chart-coria2.png?raw=true)](https://github.com/gowebUSA/MSSA-Project/blob/master/files/burndown-chart-coria2.png?raw=true)
-
-
+1. ASP.NET Core Identity
+   * Follow instructions from https://www.youtube.com/watch?v=egITMrwMOPU&list=PL6n9fhu94yhVkdrusLaQsfERmL_Jh4XmU&index=65.
+   * When installing NuGet package Microsoft.AspNetCore.Identity.EntityFrameworkCore, ensure that you are using version 3.1.1.
+   * When thrown an error on PMC Update-Database
+      * To change the IDENTITY property of a column, the column needs to be dropped and recreated.
+      * Comment out double entry for Id property on Migration file. One for Alter Table Column Id and one for Create Column Id.
+      * This link helps me understand to comment out double Id property. https://stackoverflow.com/questions/53408175/change-the-identity-property-of-a-column-the-column-needs-to-be-dropped-and-rec
