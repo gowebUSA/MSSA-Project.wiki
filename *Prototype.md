@@ -1,4 +1,4 @@
-# Online - Maintenance Action Forms (O-MAF)
+# Generated Online - Maintenance Action Forms (GO-MAF)
 ### Prototype
 ## Table Of Contents
 1. [Concept](#concept)
