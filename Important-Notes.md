@@ -80,3 +80,10 @@
    * https://tom-jaeschke.blogspot.com/2019/07/more-than-one-dbcontext-was-found.html
       * Add-Migration myMigration -Context GameContext
       * update-database -Context GameContext
+1. When creating seed data from another database, do the following:
+   * Export data to excel.
+   * Text to column to eliminate unnecessary characters.
+   * Use the following formulas:
+      * `=A152&"{"&B152&"="" "&C152&" "","&D152&"="" "&E152&" "","&H152&"="" "&I152&" "","&F152&"="&G152&""&J152&"},"`
+      * Take note that there is a space is you want to show on your text.
+      * `"" "&A1&" ""`
