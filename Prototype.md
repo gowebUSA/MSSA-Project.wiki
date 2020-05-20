@@ -20,22 +20,24 @@ Using O MAF will enable maintenance controllers to effectively manage all MAFs a
 ## Use Case Diagram
 ![UML](https://github.com/gowebUSA/MSSA-Project/blob/master/TSQL/Project-Step-7/Case%20UML.png)
 <br />
-See all user cases on the [Issues page](https://github.com/gowebUSA/MSSA-Project/issues).<br />
+See all user cases on the [Issues page](https://github.com/gowebUSA/MSSA-Project/issues). Technology used: Draw.IO<br />
 [Top](#online---maintenance-action-forms-o-maf)
 ## Wireframe
 ![Wireframe1](https://github.com/gowebUSA/MSSA-Project/blob/master/TSQL/Project-Step-7/prototype/images/Wireframe1.png)
 ![Wireframe2](https://github.com/gowebUSA/MSSA-Project/blob/master/TSQL/Project-Step-7/prototype/images/Wireframe2.png)
 ![Wireframe3](https://github.com/gowebUSA/MSSA-Project/blob/master/TSQL/Project-Step-7/prototype/images/Wireframe3.png)
 <br />
+Technology used: Pencil by Evolus<br />
 [Top](#online---maintenance-action-forms-o-maf)
 ## ERD
 ![ERD](https://github.com/gowebUSA/MSSA-Project/blob/master/TSQL/Project-Step-7/prototype/images/O-MAF%20ERD.png)
 <br />
+Technology used: SSMS View Diagram tools. You can also go to sqldbm.com to create a good diragram.<br />
 [Top](#online---maintenance-action-forms-o-maf)
 ## SQL Scripts
 ![SQL Scripts](https://github.com/gowebUSA/MSSA-Project/blob/master/TSQL/Project-Step-7/prototype/images/SQL1-7.png)
 - You can also see the full updated SQL scripts [here](https://github.com/gowebUSA/MSSA-Project/blob/master/T-SQL/o_maf.sql).
-
+Technology used: pinetools.com/merge-images to create a single page long image.<br />
 [Top](#online---maintenance-action-forms-o-maf)
 ## SQL Diagram
 ![SQL Diagram](https://github.com/gowebUSA/MSSA-Project/blob/master/TSQL/Project-Step-7/prototype/images/OMaf-Sql-Diagram-200402.png)
